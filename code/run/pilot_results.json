@@ -1,0 +1,61 @@
+{
+  "train_loss": 0.0010913388105109334,
+  "n_eval": 597,
+  "grid_resolution": 121,
+  "theta_max_deg": 14.999999999999998,
+  "cert_pass_rate": 0.9782244556113903,
+  "empirical_flip_rate": 0.01675041876046901,
+  "cert_but_flipped": 0,
+  "notcert_noflip": 3,
+  "refusal_evidence": [
+    {
+      "R_minus_delta": 0.007096320726475203,
+      "min_margin_over_grid": 0.31954561411201243
+    },
+    {
+      "R_minus_delta": 0.1235960781420335,
+      "min_margin_over_grid": 0.5600018384201928
+    },
+    {
+      "R_minus_delta": 0.02161028424749628,
+      "min_margin_over_grid": 0.4616225537051667
+    }
+  ],
+  "tie_points_delta_zero": 0,
+  "mean_delta": 0.7797367055260161,
+  "mean_R": 0.03341739173552131,
+  "max_R": 1.5666083882414745,
+  "max_R_flipped": 1.5666083882414745,
+  "min_margin_certified": 0.04624886377655235,
+  "min_R_minus_delta_flipped": 0.061851931385090986,
+  "attack_success": {
+    "eps": [
+      0.05,
+      0.1,
+      0.2,
+      0.3,
+      0.5
+    ],
+    "random": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.01
+    ],
+    "l2_grad": [
+      0.0,
+      0.005,
+      0.01,
+      0.01,
+      0.02
+    ],
+    "fisher_rao": [
+      0.0,
+      0.005,
+      0.01,
+      0.01,
+      0.02
+    ]
+  }
+}

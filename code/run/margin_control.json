@@ -1,0 +1,78 @@
+{
+  "config": {
+    "spec": "registered, with the amendment of item 6, before the run",
+    "L": 226.44825000167805,
+    "grids": [
+      121,
+      1201
+    ],
+    "temperatures": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "arithmetic": "float64 forward of the trained (float32) weights"
+  },
+  "tie_in": {
+    "released": {
+      "n_eval": 597,
+      "cert_pass_rate": 0.9782244556113903,
+      "empirical_flip_rate": 0.01675041876046901,
+      "mean_R": 0.03341739173552131,
+      "mean_delta": 0.7797367055260161
+    },
+    "retrain": {
+      "n_eval": 597,
+      "cert_pass_rate": 0.9782244556113903,
+      "empirical_flip_rate": 0.01675041876046901,
+      "mean_R": 0.03341739173552131,
+      "mean_delta": 0.7797367055260161
+    }
+  },
+  "grids": {
+    "121": {
+      "n_eval": 597,
+      "fr_ball": 578,
+      "fr_node": 578,
+      "margin": 582,
+      "node_test": 587,
+      "fr_ball_only_vs_margin": 0,
+      "margin_only_vs_fr_ball": 4,
+      "fr_node_only_vs_margin": 0,
+      "margin_only_vs_fr_node": 4
+    },
+    "1201": {
+      "n_eval": 597,
+      "fr_ball": 584,
+      "fr_node": 587,
+      "margin": 587,
+      "node_test": 587,
+      "fr_ball_only_vs_margin": 0,
+      "margin_only_vs_fr_ball": 3,
+      "fr_node_only_vs_margin": 0,
+      "margin_only_vs_fr_node": 0
+    }
+  },
+  "temperature_121": {
+    "0.5": {
+      "fr_ball": 177,
+      "margin": 582,
+      "node_test": 587
+    },
+    "1.0": {
+      "fr_ball": 578,
+      "margin": 582,
+      "node_test": 587
+    },
+    "2.0": {
+      "fr_ball": 580,
+      "margin": 582,
+      "node_test": 587
+    }
+  },
+  "bayes_label_changes_along_family": {
+    "15": 5,
+    "30": 37
+  },
+  "prediction_margin_ge_fr_ball": true
+}

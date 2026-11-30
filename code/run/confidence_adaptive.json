@@ -1,0 +1,135 @@
+{
+  "config": {
+    "grids": [
+      121,
+      1201
+    ],
+    "m_dense": 24001,
+    "n_members": 5,
+    "lipschitz": {
+      "per_member_L": [
+        226.44825000167805,
+        284.833086662116,
+        437.9878428998857,
+        274.33570185898486,
+        141.7985670423173
+      ],
+      "L_mix": 289.6925814183381,
+      "L_mean": 273.0806896929964
+    },
+    "spec": "registered before the run"
+  },
+  "results": {
+    "single": {
+      "121": {
+        "n_eval": 597,
+        "dtheta_rad": 0.004363323129985824,
+        "counts": {
+          "node": 584,
+          "fr_global": 578,
+          "fr_local": 580,
+          "margin": 582
+        },
+        "tv_global": {
+          "median": 0.4387650485030156,
+          "p90": 0.5875323811588363
+        },
+        "tv_local": {
+          "median": 9.945338765236502e-06,
+          "p90": 0.01588190930544767,
+          "max": 1.4862323111795375
+        },
+        "emp_tv": {
+          "median": 4.088405862110571e-11,
+          "max": 0.999989693031865
+        },
+        "looseness_local_median": 221230.73838464782
+      },
+      "1201": {
+        "n_eval": 597,
+        "dtheta_rad": 0.00043633231299858234,
+        "counts": {
+          "node": 584,
+          "fr_global": 584,
+          "fr_local": 584,
+          "margin": 587
+        },
+        "tv_global": {
+          "median": 0.04618979976959029,
+          "p90": 0.06525979560289974
+        },
+        "tv_local": {
+          "median": 6.651051498476388e-07,
+          "p90": 0.001331490593194076,
+          "max": 1.0507463394484642
+        },
+        "emp_tv": {
+          "median": 4.088405862110571e-11,
+          "max": 0.999989693031865
+        },
+        "looseness_local_median": 14627.467920844267
+      }
+    },
+    "ensemble": {
+      "121": {
+        "n_eval": 598,
+        "dtheta_rad": 0.004363323129985824,
+        "counts": {
+          "node": 587,
+          "fr_global": 504,
+          "fr_local": 574,
+          "margin": 220
+        },
+        "tv_global": {
+          "median": 0.5501415627858028,
+          "p90": 0.7232559402835262
+        },
+        "tv_local": {
+          "median": 0.0006592608400155372,
+          "p90": 0.11938189996503447,
+          "max": 1.5445593503320816
+        },
+        "emp_tv": {
+          "median": 5.4786985189260696e-08,
+          "max": 0.9980854241724681
+        },
+        "looseness_local_median": 17548.392768146627
+      },
+      "1201": {
+        "n_eval": 598,
+        "dtheta_rad": 0.00043633231299858234,
+        "counts": {
+          "node": 587,
+          "fr_global": 586,
+          "fr_local": 586,
+          "margin": 586
+        },
+        "tv_global": {
+          "median": 0.0593916082071822,
+          "p90": 0.08408291770752849
+        },
+        "tv_local": {
+          "median": 3.2040137633117913e-05,
+          "p90": 0.0082104997249668,
+          "max": 1.0426636106207217
+        },
+        "emp_tv": {
+          "median": 5.4786985189260696e-08,
+          "max": 0.9980854241724681
+        },
+        "looseness_local_median": 694.7971218098795
+      }
+    }
+  },
+  "dense_violations": {
+    "flip": 0,
+    "remainder": 0,
+    "tv": 0
+  },
+  "verdicts": {
+    "H1_soundness": "PASS",
+    "H2_argmax_local_equals_node_at_121": false,
+    "H3_tv_local_single_median_le_1e-4": true,
+    "H3_tv_local_ensemble_median_le_1e-3": true
+  }
+}

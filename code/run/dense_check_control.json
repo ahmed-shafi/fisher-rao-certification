@@ -1,0 +1,14 @@
+{
+  "released": "confidence_adaptive.json (H1(b), single model, m = 121)",
+  "n_points_checked": 580,
+  "max_ratio_dist_over_kappa": 0.13445668905694422,
+  "violations_by_kappa_scale": {
+    "0.5": 0,
+    "0.1": 9552,
+    "0": 13723022,
+    "1.0": 0
+  },
+  "check_can_fire": true,
+  "seconds": 268.9,
+  "utc": "2026-10-03T12:56:18+00:00"
+}

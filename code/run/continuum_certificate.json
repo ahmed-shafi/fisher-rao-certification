@@ -1,0 +1,91 @@
+{
+  "config": {
+    "grids": [
+      121,
+      1201,
+      12001
+    ],
+    "m_dense": 24001,
+    "theta_max_deg": 14.999999999999998,
+    "bound": "R_grid + L*||x||*dtheta/(4*sqrt(2)) < delta; L = prod ||W_i||_2 (ReLU)",
+    "arithmetic": "float64 forward of the trained (float32) weights",
+    "spec": "registered 2026-10-03 before the run"
+  },
+  "tie_in": {
+    "released": {
+      "n_eval": 597,
+      "cert_pass_rate": 0.9782244556113903,
+      "empirical_flip_rate": 0.01675041876046901,
+      "mean_R": 0.03341739173552131,
+      "mean_delta": 0.7797367055260161
+    },
+    "retrain": {
+      "n_eval": 597,
+      "cert_pass_rate": 0.9782244556113903,
+      "empirical_flip_rate": 0.01675041876046901,
+      "mean_R": 0.03341739173552131,
+      "mean_delta": 0.7797367055260161
+    },
+    "equal": {
+      "n_eval": true,
+      "cert_pass_rate": true,
+      "empirical_flip_rate": true,
+      "mean_R": true,
+      "mean_delta": true
+    }
+  },
+  "lipschitz": {
+    "per_layer_spectral_norm": [
+      4.670252283163649,
+      20.391270805169206,
+      2.377849343864042
+    ],
+    "product_L": 226.44825000167805,
+    "within_predicted_range_20_2000": true
+  },
+  "empirical_max_jz_spectral_norm": 41.67447357015541,
+  "looseness_L_over_empirical": 5.433739903648015,
+  "grids": {
+    "121": {
+      "dtheta_rad": 0.004363323129985824,
+      "n_eval": 597,
+      "node_pass": 584,
+      "node_pass_rate": 0.9782244556113903,
+      "cont_pass": 578,
+      "cont_pass_rate": 0.9681742043551089,
+      "remainder_mean": 0.455141072982775,
+      "remainder_max": 0.8599256990408578
+    },
+    "1201": {
+      "dtheta_rad": 0.00043633231299858234,
+      "n_eval": 597,
+      "node_pass": 584,
+      "node_pass_rate": 0.9782244556113903,
+      "cont_pass": 584,
+      "cont_pass_rate": 0.9782244556113903,
+      "remainder_mean": 0.0455141072982775,
+      "remainder_max": 0.08599256990408577
+    },
+    "12001": {
+      "dtheta_rad": 4.3633231299858234e-05,
+      "n_eval": 597,
+      "node_pass": 584,
+      "node_pass_rate": 0.9782244556113903,
+      "cont_pass": 584,
+      "cont_pass_rate": 0.9782244556113903,
+      "remainder_mean": 0.00455141072982775,
+      "remainder_max": 0.008599256990408578
+    }
+  },
+  "smallest_grid_cont_ge_90pct_node": 121,
+  "dense_check": {
+    "m_dense": 24001,
+    "n_checked": 584,
+    "cont_certified_flipped": 0,
+    "violations": []
+  },
+  "verdicts": {
+    "H1_soundness": "PASS",
+    "H2_non_vacuity_at_1201": "PASS"
+  }
+}

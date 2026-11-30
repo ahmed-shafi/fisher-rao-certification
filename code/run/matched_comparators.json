@@ -1,0 +1,314 @@
+{
+  "config": {
+    "grids": [
+      121,
+      1201
+    ],
+    "m_dense": 24001,
+    "n_members": 5,
+    "lipschitz": {
+      "per_member_L": [
+        226.44825000167805,
+        284.833086662116,
+        437.9878428998857,
+        274.33570185898486,
+        141.7985670423173
+      ],
+      "L_mix": 289.6925814183381,
+      "L_mean": 273.0806896929964
+    },
+    "spec": "registered 2026-10-03 19:40, amended 19:46, before the run"
+  },
+  "tie_in_confidence_adaptive": {
+    "single_121": true,
+    "single_1201": true,
+    "ensemble_121": true,
+    "ensemble_1201": true
+  },
+  "results": {
+    "single": {
+      "121": {
+        "n_eval": 597,
+        "counts": {
+          "node": 584,
+          "fr_global": 578,
+          "fr_local": 580,
+          "margin": 582,
+          "adaptive_prob_margin": 579
+        },
+        "tv_global": {
+          "median": 0.4387650485030156,
+          "p90": 0.5875323811588363,
+          "max": 1.4862323111795375
+        },
+        "tv_local": {
+          "median": 9.945338765236502e-06,
+          "p90": 0.01588190930544767,
+          "max": 1.4862323111795375
+        },
+        "tv_vertex": {
+          "median": 2.961976222307681e-10,
+          "p90": 0.000985833627372932,
+          "max": 1.0988585649582863
+        },
+        "tv_direct_global": {
+          "median": 0.4542239081899893,
+          "p90": 0.6276676015604127,
+          "max": 1.5077743455037673
+        },
+        "tv_direct_local": {
+          "median": 2.943538707691272e-10,
+          "p90": 0.0009508138911947639,
+          "max": 1.409122952524761
+        },
+        "tv_combined": {
+          "median": 2.943538707691272e-10,
+          "p90": 0.000950436525207998,
+          "max": 1.0988585649582863
+        },
+        "emp_tv_exact": {
+          "median": 4.0883932315785104e-11,
+          "max": 0.999989693031865
+        },
+        "gain_local_over_vertex_median": 34373.93181462115,
+        "gain_local_over_direct_median": 34792.96707270375,
+        "looseness_vertex": {
+          "median": 6.403100644196097,
+          "p90": 13.238009340236088
+        },
+        "looseness_direct_local": {
+          "median": 6.313679607188162,
+          "p90": 12.55244638069704
+        },
+        "looseness_local_median": 221230.73838464782,
+        "vertex_term_active_share": 0.9865996649916248,
+        "fr_term_active_in_combined_share": 0.135678391959799,
+        "combined_strictly_below_direct_share": 0.135678391959799
+      },
+      "1201": {
+        "n_eval": 597,
+        "counts": {
+          "node": 584,
+          "fr_global": 584,
+          "fr_local": 584,
+          "margin": 587,
+          "adaptive_prob_margin": 587
+        },
+        "tv_global": {
+          "median": 0.04618979976959029,
+          "p90": 0.06525979560289974,
+          "max": 1.0507463394484642
+        },
+        "tv_local": {
+          "median": 6.651051498476388e-07,
+          "p90": 0.001331490593194076,
+          "max": 1.0507463394484642
+        },
+        "tv_vertex": {
+          "median": 5.4229299553345236e-11,
+          "p90": 0.00033201850001816354,
+          "max": 0.9999944418014425
+        },
+        "tv_direct_global": {
+          "median": 0.04620623986270435,
+          "p90": 0.06529452648591244,
+          "max": 1.0507681582790553
+        },
+        "tv_direct_local": {
+          "median": 5.1096817266779e-11,
+          "p90": 0.00033178299670057963,
+          "max": 0.9999916806507947
+        },
+        "tv_combined": {
+          "median": 5.1096817266779e-11,
+          "p90": 0.00033178299670057963,
+          "max": 0.9999916806507947
+        },
+        "emp_tv_exact": {
+          "median": 4.0883932315785104e-11,
+          "max": 0.999989693031865
+        },
+        "gain_local_over_vertex_median": 10815.518206472547,
+        "gain_local_over_direct_median": 12598.714178622251,
+        "looseness_vertex": {
+          "median": 1.2207819296215363,
+          "p90": 1.9170493676856035
+        },
+        "looseness_direct_local": {
+          "median": 1.2050066200185194,
+          "p90": 1.319118101478553
+        },
+        "looseness_local_median": 14627.467920844267,
+        "vertex_term_active_share": 0.981574539363484,
+        "fr_term_active_in_combined_share": 0.07370184254606366,
+        "combined_strictly_below_direct_share": 0.07370184254606366
+      }
+    },
+    "ensemble": {
+      "121": {
+        "n_eval": 598,
+        "counts": {
+          "node": 587,
+          "fr_global": 504,
+          "fr_local": 574,
+          "margin": 220,
+          "adaptive_prob_margin": 576
+        },
+        "tv_global": {
+          "median": 0.5501415627858028,
+          "p90": 0.7232559402835262,
+          "max": 1.5445593503320816
+        },
+        "tv_local": {
+          "median": 0.0006592608400155372,
+          "p90": 0.11938189996503447,
+          "max": 1.5445593503320816
+        },
+        "tv_vertex": {
+          "median": 1.3369708283538892e-06,
+          "p90": 0.02765110006685098,
+          "max": 1.0888343666321987
+        },
+        "tv_direct_global": {
+          "median": 0.5485966308749932,
+          "p90": 0.7590419568476069,
+          "max": 1.5497332256723642
+        },
+        "tv_direct_local": {
+          "median": 8.016122239513088e-07,
+          "p90": 0.016328435601976946,
+          "max": 1.2393250719167348
+        },
+        "tv_combined": {
+          "median": 8.016122239513088e-07,
+          "p90": 0.016328435601976946,
+          "max": 1.0018932279510235
+        },
+        "emp_tv_exact": {
+          "median": 5.4786985152203084e-08,
+          "max": 0.998085424172468
+        },
+        "gain_local_over_vertex_median": 510.9529151782931,
+        "gain_local_over_direct_median": 1100.4250891561974,
+        "looseness_vertex": {
+          "median": 11.449186339256013,
+          "p90": 89.29847502818093
+        },
+        "looseness_direct_local": {
+          "median": 6.377723140399649,
+          "p90": 27.373418784411538
+        },
+        "looseness_local_median": 17548.392768146627,
+        "vertex_term_active_share": 0.9849498327759197,
+        "fr_term_active_in_combined_share": 0.006688963210702341,
+        "combined_strictly_below_direct_share": 0.006688963210702341
+      },
+      "1201": {
+        "n_eval": 598,
+        "counts": {
+          "node": 587,
+          "fr_global": 586,
+          "fr_local": 586,
+          "margin": 586,
+          "adaptive_prob_margin": 587
+        },
+        "tv_global": {
+          "median": 0.0593916082071822,
+          "p90": 0.08408291770752849,
+          "max": 1.0426636106207217
+        },
+        "tv_local": {
+          "median": 3.2040137633117913e-05,
+          "p90": 0.0082104997249668,
+          "max": 1.0426636106207217
+        },
+        "tv_vertex": {
+          "median": 1.2048749159028775e-07,
+          "p90": 0.0032436868728609714,
+          "max": 0.9999175517871995
+        },
+        "tv_direct_global": {
+          "median": 0.056037457779887015,
+          "p90": 0.07941757899707187,
+          "max": 1.0401212862041698
+        },
+        "tv_direct_local": {
+          "median": 9.282898733314912e-08,
+          "p90": 0.003153515477846502,
+          "max": 0.9980883619386508
+        },
+        "tv_combined": {
+          "median": 9.282898733314912e-08,
+          "p90": 0.003153515477846502,
+          "max": 0.9980883619386508
+        },
+        "emp_tv_exact": {
+          "median": 5.4786985152203084e-08,
+          "max": 0.998085424172468
+        },
+        "gain_local_over_vertex_median": 326.9628795002551,
+        "gain_local_over_direct_median": 547.0515585506164,
+        "looseness_vertex": {
+          "median": 1.2590766543086398,
+          "p90": 2.5878953499643798
+        },
+        "looseness_direct_local": {
+          "median": 1.1934863188157925,
+          "p90": 1.4519353961785024
+        },
+        "looseness_local_median": 694.7971218098795,
+        "vertex_term_active_share": 0.9765886287625418,
+        "fr_term_active_in_combined_share": 0.0,
+        "combined_strictly_below_direct_share": 0.0
+      }
+    }
+  },
+  "violations": {
+    "tv_vertex": 0,
+    "tv_direct_global": 0,
+    "tv_direct_local": 0,
+    "tv_combined": 0,
+    "vertex_gt_local": 0,
+    "rho_remainder": 0,
+    "adaptive_margin_flip": 0
+  },
+  "detection_factors_max_ratio": {
+    "tv_vertex": 0.9999952512040278,
+    "tv_direct_local": 0.9999999972084253,
+    "rho_remainder": 0.173215828451897
+  },
+  "max_abs_exact_minus_naive_emp_tv": 2.554655400269311e-16,
+  "verdicts": {
+    "H1_soundness": "PASS",
+    "H2_vertex_gain_ge_100_at_121": {
+      "single": true,
+      "ensemble": true
+    },
+    "H3_vertex_looseness_le_100": {
+      "single_121": true,
+      "single_1201": true,
+      "ensemble_121": true,
+      "ensemble_1201": true
+    },
+    "H4_direct_gain_ge_100_at_121": {
+      "single": true,
+      "ensemble": true
+    },
+    "H5_direct_median_le_vertex_median": {
+      "single_121": true,
+      "single_1201": true,
+      "ensemble_121": true,
+      "ensemble_1201": true
+    },
+    "H6_adaptive_margin_ge_fr_local_at_121": {
+      "single": false,
+      "ensemble": true
+    },
+    "H7_fr_active_in_combined_le_10pct": {
+      "single_121": false,
+      "single_1201": true,
+      "ensemble_121": true,
+      "ensemble_1201": true
+    }
+  }
+}

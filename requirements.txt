@@ -1,0 +1,7 @@
+# torch, torchvision and numpy: the versions recorded in the provenance of the released runs (Python 3.13.5,
+# CPU, Windows 11). Bitwise reproduction is expected only on the same CPU stack; see README.md.
+torch==2.10.0        # CPU build: pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+torchvision==0.25.0  # CIFAR scripts only
+numpy==2.5.2         # the November 2026 exact-conversion runs recorded numpy 2.2.6
+mpmath>=1.3          # high-precision self-tests (version not recorded)
+matplotlib>=3.10     # figure scripts only (version not recorded; matplotlib 3.11.1 redraws the same plotted data)

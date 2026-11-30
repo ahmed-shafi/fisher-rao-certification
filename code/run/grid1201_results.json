@@ -1,0 +1,26 @@
+{
+  "control_121": {
+    "n_grid": 121,
+    "n_eval": 597,
+    "cert_pass_rate": 0.9782244556113903,
+    "empirical_flip_rate": 0.01675041876046901,
+    "cert_but_flipped": 0,
+    "notcert_noflip": 3,
+    "mean_R": 0.03341739173552131,
+    "mean_delta": 0.7797367055260161,
+    "max_R": 1.5666083882414745,
+    "max_R_flipped": 1.5666083882414745
+  },
+  "dense_1201": {
+    "n_grid": 1201,
+    "n_eval": 597,
+    "cert_pass_rate": 0.9782244556113903,
+    "empirical_flip_rate": 0.01675041876046901,
+    "cert_but_flipped": 0,
+    "notcert_noflip": 3,
+    "mean_R": 0.033500371963919674,
+    "mean_delta": 0.7797367055260161,
+    "max_R": 1.566608391782926,
+    "max_R_flipped": 1.566608391782926
+  }
+}

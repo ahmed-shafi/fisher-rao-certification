@@ -1,0 +1,314 @@
+{
+  "config": {
+    "grids": [
+      121,
+      1201
+    ],
+    "m_dense": 24001,
+    "n_points": null,
+    "n_members": 5,
+    "spec": "registered 2026-10-03 23:38 before the run",
+    "smoke": false
+  },
+  "provenance": {
+    "utc_start": "2026-10-03T17:43:44+00:00",
+    "argv": [
+      "comparators_ext.py"
+    ],
+    "run_tag": null,
+    "python": "3.13.5",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "hostname": "Shafi",
+    "numpy": "2.5.2",
+    "torch": "2.10.0+cpu",
+    "torch_cuda": null,
+    "cudnn": null,
+    "cuda_available": false,
+    "cudnn_deterministic": false,
+    "cudnn_benchmark": false,
+    "cudnn_allow_tf32": true,
+    "matmul_allow_tf32": false,
+    "default_dtype": "torch.float32",
+    "source_sha256": {
+      "comparators_ext.py": "153ff05ab3bab77a2df404b35d617180bfc65cd75560a67db2f65ec838ff2008",
+      "matched_comparators.py": "46eeee6a997380a9db8c5e7cd968b6d1847b4bc8675ffa615ab56069f8b28f16",
+      "confidence_adaptive.py": "9b9853595e5e64cd197a18aa8adcaa9f94be6440d61bbf5863c2fb9c8bf5c1a9"
+    },
+    "git_commit": "c895b53105102cf84480eebf20dab7b56c2a0f8f",
+    "git_script_status": "??",
+    "torchvision": "0.25.0+cpu",
+    "gpu": null,
+    "utc_last_save": "2026-10-03T17:56:43+00:00",
+    "elapsed_s_this_session": 778.6,
+    "utc_end": "2026-10-03T17:56:43+00:00"
+  },
+  "cells": {
+    "single_121": {
+      "n_eval": 597,
+      "counts": {
+        "node": 584,
+        "fr_global": 578,
+        "fr_local": 580,
+        "margin": 582,
+        "adaptive_prob_margin": 579,
+        "segment_margin": 582
+      },
+      "tv_log_direct": {
+        "median": 2.94353870734641e-10,
+        "p90": 0.0009504950717028989,
+        "max": 1.404173903355409
+      },
+      "tv_log_vertex": {
+        "median": 2.9619762219199436e-10,
+        "p90": 0.0009854714860656603,
+        "max": 1.1915052512127884
+      },
+      "tv_gf": {
+        "median": 2.94353870734641e-10,
+        "p90": 0.0009500575475226494,
+        "max": 1.0900515820980978
+      },
+      "tv_all": {
+        "median": 2.94353870734641e-10,
+        "p90": 0.0009500575475226494,
+        "max": 1.0900515820980978
+      },
+      "emp_tv_exact": {
+        "median": 4.0883932315785104e-11,
+        "max": 0.999989693031865
+      },
+      "looseness_log_direct": {
+        "median": 6.313679607163848,
+        "p90": 12.552446380696761
+      },
+      "looseness_log_vertex": {
+        "median": 6.403100644196116,
+        "p90": 13.238009112408808
+      },
+      "looseness_gf": {
+        "median": 6.289174265723175,
+        "p90": 12.552446380696761
+      },
+      "fr_vertex_strict_min_share": 0.0,
+      "fr_lecam_strict_min_share": 0.008375209380234505,
+      "domination_violations": 0,
+      "violations": {
+        "tv_log_direct": 0,
+        "tv_log_vertex": 0,
+        "tv_gf": 0,
+        "tv_all": 0,
+        "logistic_remainder": 0,
+        "segment_flip": 0,
+        "memberwise_flip": 0
+      },
+      "detection_factors_max_ratio": {
+        "tv_gf": 0.9999893694126211,
+        "logistic_remainder": 0.9999999900978985
+      }
+    },
+    "single_1201": {
+      "n_eval": 597,
+      "counts": {
+        "node": 584,
+        "fr_global": 584,
+        "fr_local": 584,
+        "margin": 587,
+        "adaptive_prob_margin": 587,
+        "segment_margin": 587
+      },
+      "tv_log_direct": {
+        "median": 5.109681726672685e-11,
+        "p90": 0.00033178158400233647,
+        "max": 0.9999916806488194
+      },
+      "tv_log_vertex": {
+        "median": 5.422929955306465e-11,
+        "p90": 0.0003320100360100384,
+        "max": 1.191374177272772
+      },
+      "tv_gf": {
+        "median": 5.109681726672685e-11,
+        "p90": 0.00033178158400233647,
+        "max": 0.9999916806488194
+      },
+      "tv_all": {
+        "median": 5.109681726672685e-11,
+        "p90": 0.00033178158400233647,
+        "max": 0.9999916806488194
+      },
+      "emp_tv_exact": {
+        "median": 4.0883932315785104e-11,
+        "max": 0.999989693031865
+      },
+      "looseness_log_direct": {
+        "median": 1.2050066200185194,
+        "p90": 1.3191181014785522
+      },
+      "looseness_log_vertex": {
+        "median": 1.2230048242836034,
+        "p90": 2.0195554165612113
+      },
+      "looseness_gf": {
+        "median": 1.2045068096098817,
+        "p90": 1.3191181014785522
+      },
+      "fr_vertex_strict_min_share": 0.0,
+      "fr_lecam_strict_min_share": 0.0033500837520938024,
+      "domination_violations": 0,
+      "violations": {
+        "tv_log_direct": 0,
+        "tv_log_vertex": 0,
+        "tv_gf": 0,
+        "tv_all": 0,
+        "logistic_remainder": 0,
+        "segment_flip": 0,
+        "memberwise_flip": 0
+      },
+      "detection_factors_max_ratio": {
+        "tv_gf": 0.9999999972084253,
+        "logistic_remainder": 0.9999999979788436
+      }
+    },
+    "ensemble_121": {
+      "n_eval": 598,
+      "counts": {
+        "node": 587,
+        "fr_global": 504,
+        "fr_local": 574,
+        "margin": 220,
+        "adaptive_prob_margin": 576,
+        "memberwise_node_margin": 569,
+        "memberwise_segment_margin": 569
+      },
+      "tv_log_direct": {
+        "median": 8.01611687508086e-07,
+        "p90": 0.01611278625103593,
+        "max": 1.2279704348346265
+      },
+      "tv_log_vertex": {
+        "median": 8.01652443904565e-07,
+        "p90": 0.016282511425491693,
+        "max": 1.3564567053892393
+      },
+      "tv_gf": {
+        "median": 8.01611687508086e-07,
+        "p90": 0.015925655437811104,
+        "max": 1.0014729075535278
+      },
+      "tv_all": {
+        "median": 8.01611687508086e-07,
+        "p90": 0.015925655437811104,
+        "max": 1.0014729075535278
+      },
+      "emp_tv_exact": {
+        "median": 5.4786985152203084e-08,
+        "max": 0.998085424172468
+      },
+      "looseness_log_direct": {
+        "median": 6.2777181986251085,
+        "p90": 27.373418784082435
+      },
+      "looseness_log_vertex": {
+        "median": 6.372003236488649,
+        "p90": 28.092323028747227
+      },
+      "looseness_gf": {
+        "median": 6.037834607427699,
+        "p90": 27.373418784082435
+      },
+      "fr_vertex_strict_min_share": 0.0,
+      "fr_lecam_strict_min_share": 0.0,
+      "domination_violations": 0,
+      "violations": {
+        "tv_log_direct": 0,
+        "tv_log_vertex": 0,
+        "tv_gf": 0,
+        "tv_all": 0,
+        "logistic_remainder": 0,
+        "segment_flip": 0,
+        "memberwise_flip": 0
+      },
+      "detection_factors_max_ratio": {
+        "tv_gf": 0.9966174987306098,
+        "logistic_remainder": 0.9999846232910558
+      }
+    },
+    "ensemble_1201": {
+      "n_eval": 598,
+      "counts": {
+        "node": 587,
+        "fr_global": 586,
+        "fr_local": 586,
+        "margin": 586,
+        "adaptive_prob_margin": 587,
+        "memberwise_node_margin": 580,
+        "memberwise_segment_margin": 580
+      },
+      "tv_log_direct": {
+        "median": 9.282897989566579e-08,
+        "p90": 0.003153237802739293,
+        "max": 0.998088361931374
+      },
+      "tv_log_vertex": {
+        "median": 1.1688718458016839e-07,
+        "p90": 0.003179801157168515,
+        "max": 1.3564023698538652
+      },
+      "tv_gf": {
+        "median": 9.282897989566579e-08,
+        "p90": 0.003153237802739293,
+        "max": 0.998088361931374
+      },
+      "tv_all": {
+        "median": 9.282897989566579e-08,
+        "p90": 0.003153237802739293,
+        "max": 0.998088361931374
+      },
+      "emp_tv_exact": {
+        "median": 5.4786985152203084e-08,
+        "max": 0.998085424172468
+      },
+      "looseness_log_direct": {
+        "median": 1.193107563732322,
+        "p90": 1.451935361700738
+      },
+      "looseness_log_vertex": {
+        "median": 1.2488417097078304,
+        "p90": 2.552203212296396
+      },
+      "looseness_gf": {
+        "median": 1.1926929214295732,
+        "p90": 1.451935361700738
+      },
+      "fr_vertex_strict_min_share": 0.0,
+      "fr_lecam_strict_min_share": 0.0,
+      "domination_violations": 0,
+      "violations": {
+        "tv_log_direct": 0,
+        "tv_log_vertex": 0,
+        "tv_gf": 0,
+        "tv_all": 0,
+        "logistic_remainder": 0,
+        "segment_flip": 0,
+        "memberwise_flip": 0
+      },
+      "detection_factors_max_ratio": {
+        "tv_gf": 0.9999970566144061,
+        "logistic_remainder": 0.9999975785773608
+      }
+    }
+  },
+  "verdicts": {
+    "H1_soundness": "PASS",
+    "H2_segment_ge_node_margin": {
+      "single_121": true,
+      "single_1201": true
+    },
+    "H3_fr_vertex_never_strict_min": {
+      "single_121": true,
+      "single_1201": true,
+      "ensemble_121": true,
+      "ensemble_1201": true
+    }
+  }
+}
