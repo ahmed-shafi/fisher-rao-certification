@@ -96,7 +96,8 @@ def main():
     axes[0].set_ylabel("bound / realized change")
     axes[0].set_ylim(0.75, 5e4)
     axes[0].set_yticks([1, 10, 100, 1000, 10000])
-    axes[0].set_yticklabels(["1", "10", "100", "1000", "10000"])
+    # journal style: a thousands comma for five or more digits, none for four
+    axes[0].set_yticklabels(["1", "10", "100", "1000", "10,000"])
     axes[0].set_xlim(5e-12, 0.5)
     axes[0].set_xticks([1e-10, 1e-8, 1e-6, 1e-4, 1e-2])
     # direct labels (panel a only; the colours are the same in panel b and in Figure 1b)
